@@ -25,9 +25,3 @@ A fast, intuitive, and powerful video editing application built for creators. Wh
    # Windows
    start index.html
    ```
-
----
-
-## 📄 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
