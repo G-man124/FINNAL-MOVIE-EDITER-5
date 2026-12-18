@@ -1,21 +1,33 @@
-MIT License
+Copyright (c) 2026 Grayson Ogus
 
-Copyright (c) 2026 Grayson
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+FINNAL-MOVIE-EDITER-5 Source-Available License
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Permission is granted to view, download, use, modify, and run the software
+for personal, educational, and non-commercial purposes, provided that this
+copyright notice and license text are included with all copies or substantial
+portions of the software.
+
+The following acts are prohibited without prior written permission from the
+copyright holder:
+
+1. Selling, licensing, sublicensing, or otherwise commercially exploiting the
+   software or any derivative work.
+2. Charging a fee for access to, distribution of, or use of the software or
+   any derivative work, except for a written licensing agreement from the
+   copyright holder.
+3. Redistributing modified or unmodified copies of the software for
+   commercial purposes.
+4. Using the software or derivative works in a commercial product or service.
+
+Commercial use includes use in a business, for profit, or to generate revenue
+or any other commercial benefit. Redistribution for free is permitted only if
+this license is preserved and the software is not bundled into a commercial
+product or service.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
